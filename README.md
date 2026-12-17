@@ -1,7 +1,7 @@
  
 <div align="center">
 
-<img src="https://chatgpt.com/s/m_6b23e9adceb881919ba1920e77ea56d7" width="100%" alt="Rafael Santos - Developer Banner">
+<img src="assets/github-banner.png" width="100%" alt="Rafael Santos - Developer Banner">
 
 # Rafael Santos | `rafa-ss`
 
