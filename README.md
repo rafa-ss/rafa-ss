@@ -1,16 +1,18 @@
+ 
 <div align="center">
 
 <img src="assets/github-banner.png" width="100%" alt="Rafael Santos - Developer Banner">
 
-Rafael Santos | rafa-ss
+# Rafael Santos | `rafa-ss`
 
-Desenvolvedor de Sistemas • Tecnologia • Soluções Digitais
+### Desenvolvedor de Sistemas • Tecnologia • Soluções Digitais
 
-Transformando ideias em soluções digitais.
+*Transformando ideias em soluções digitais.*
 
+[![GitHub](https://img.shields.io/badge/GitHub-rafa--ss-181717?style=for-the-badge&logo=github)](https://github.com/rafa-ss)
+[![Profile Views](https://komarev.com/ghpvc/?username=rafa-ss&style=for-the-badge&color=087EFF)](https://github.com/rafa-ss)
 
-
-## 🇧🇷 Sobre mim | 🇺🇸 About me
+</div>
 
 ---
 
