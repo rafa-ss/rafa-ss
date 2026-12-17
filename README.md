@@ -1,13 +1,14 @@
- 
 <div align="center">
 
-<img src="assets/github-banner.png"
-     width="100%"
-     alt="Rafael Santos - Desenvolvedor de Sistemas">
+<img src="assets/github-banner.png" width="100%" alt="Rafael Santos - Developer Banner">
 
-</div>
+Rafael Santos | rafa-ss
 
----
+Desenvolvedor de Sistemas • Tecnologia • Soluções Digitais
+
+Transformando ideias em soluções digitais.
+
+
 
 ## 🇧🇷 Sobre mim | 🇺🇸 About me
 
