@@ -1,7 +1,7 @@
  
 <div align="center">
 
-<img src="assets/A1.png" width="30%" alt="Rafael Santos - Developer Banner">
+<img src="assets/A2.png" width="30%" alt="Rafael Santos - Developer Banner">
 
 # Rafael Santos | `rafa-ss`
 
